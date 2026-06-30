@@ -1,0 +1,5 @@
+[2025-08-26 23:17:43] request: {"turn": 1, "board": [[0, 0, 0], [0, 0, 0], [0, 0, 0]]}
+[2025-08-26 23:17:43] error: {"err": "Completions.create() got an unexpected keyword argument 'emperature'. Did you mean 'temperature'?", "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\yk563\\Downloads\\react-omok-project\\backend\\llm_server.py\", line 306, in get_ai_move\n    chat = client.chat.completions.create(\n        model=OPENAI_MODEL,\n    ...<6 lines>...\n        timeout=1.8,  # <= 추가! SDK 버전에 따라 인자명이 다르면 제거해도 되고, ai.py 쪽에서 2초 폴백함\n    )\n  File \"C:\\Users\\yk563\\Downloads\\react-omok-project\\.venv\\Lib\\site-packages\\openai\\_utils\\_utils.py\", line 287, in wrapper\n    return func(*args, **kwargs)\nTypeError: Completions.create() got an unexpected keyword argument 'emperature'. Did you mean 'temperature'?\n"}
+[2025-08-26 23:17:43] fallback_error: {"x": 0, "y": 1}
+[2025-08-26 23:22:12] request: {"turn": 1, "board": [[0, 0, 0], [0, 0, 0], [0, 0, 0]]}
+[2025-08-26 23:22:12] opening_center: {"x": 1, "y": 1}
